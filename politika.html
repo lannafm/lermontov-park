@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="vibe.css">
 <style>
-<style>
+
   /* ---- тема: «Тёмный лес + кость» ----------------------------------------- */
   .v-page {
     --v-canvas: #f3f1e9; --v-surface: #fdfcf7;
@@ -304,8 +304,10 @@
     .rev__q, .rev__who, .rev__fact, .acard__q, .acard__who, .part__legend, .part__note, .close__hint, .close__meta, .foot,
     .v-page .v-label, .close__meta b, .steps__n, .acard figcaption { font-size: .95rem; }
   }
-</style>
-  html, body { background: var(--v-canvas, #f6f7f1); }
+  .foot a { color: var(--v-ink); text-decoration: underline; text-underline-offset: .2em; } .foot__pol a { min-height: 44px; display: inline-flex; align-items: center; }
+
+  html, body { background: #f3f1e9 !important; }
+  .v-page { background: #f3f1e9 !important; min-height: 100vh; }
   .pol { max-width: 74ch; margin: 0 auto; }
   .pol h1 { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.6rem, 1.2rem + 2vw, 2.5rem); line-height: 1.08; letter-spacing: var(--v-track-tight, -.02em); margin: 0 0 var(--v-5); text-wrap: balance; }
   .pol h2 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); line-height: 1.2; margin: var(--v-6) 0 var(--v-2); text-wrap: balance; }
